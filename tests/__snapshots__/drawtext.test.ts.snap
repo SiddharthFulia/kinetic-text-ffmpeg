@@ -1,0 +1,3 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`buildDrawtext snapshots > slide-in from top with stroke + shadow 1`] = `"fontfile='/fonts/Inter-Bold.ttf':text='Sid'\\''s intro':fontsize=96:fontcolor=#ff6b9d:borderw=4:bordercolor=#1a0410:shadowcolor=black@0.6:shadowx=2:shadowy=2:x='640-text_w/2':y='(360-text_h/2)+(-216)*(1-((1+(1.70158+1)*(clip((t-0)/0.35,0,1)-1)*(clip((t-0)/0.35,0,1)-1)*(clip((t-0)/0.35,0,1)-1)+1.70158*(clip((t-0)/0.35,0,1)-1)*(clip((t-0)/0.35,0,1)-1))))':alpha='(0+(1)*((1+(1.70158+1)*(clip((t-0)/0.35,0,1)-1)*(clip((t-0)/0.35,0,1)-1)*(clip((t-0)/0.35,0,1)-1)+1.70158*(clip((t-0)/0.35,0,1)-1)*(clip((t-0)/0.35,0,1)-1))))':enable='between(t,0,3)'"`;
