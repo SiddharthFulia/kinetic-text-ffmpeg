@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>kinetic-text preview</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0a0a0e;
+        --panel: #15151c;
+        --fg: #e5e5ec;
+        --accent: #ff6b9d;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+        min-height: 100vh;
+        display: grid;
+        grid-template-columns: 1fr 380px;
+        gap: 16px;
+        padding: 16px;
+      }
+      .stage {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      canvas {
+        background: #000;
+        width: 100%;
+        max-width: 960px;
+        aspect-ratio: 16 / 9;
+        border-radius: 8px;
+        display: block;
+      }
+      .controls {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+      button {
+        background: var(--accent);
+        color: #1b0510;
+        border: 0;
+        padding: 8px 14px;
+        border-radius: 6px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button.secondary {
+        background: transparent;
+        color: var(--fg);
+        border: 1px solid #2a2a35;
+      }
+      input[type="range"] { flex: 1; }
+      textarea {
+        width: 100%;
+        height: calc(100vh - 60px);
+        background: var(--panel);
+        color: var(--fg);
+        border: 1px solid #2a2a35;
+        border-radius: 8px;
+        padding: 12px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 13px;
+        resize: none;
+      }
+      .meta { font-size: 12px; opacity: 0.7; }
+      @media (max-width: 720px) {
+        body { grid-template-columns: 1fr; }
+        textarea { height: 240px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stage">
+      <canvas id="stage" width="1280" height="720"></canvas>
+      <div class="controls">
+        <button id="play">Play</button>
+        <button id="pause" class="secondary">Pause</button>
+        <input id="scrub" type="range" min="0" max="10" step="0.01" value="0" />
+        <span class="meta" id="time">0.00s</span>
+      </div>
+      <p class="meta">Canvas preview shares easing math with the ffmpeg side.</p>
+    </div>
+    <div>
+      <textarea id="json" spellcheck="false"></textarea>
+    </div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
