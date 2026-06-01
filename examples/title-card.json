@@ -1,0 +1,36 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "defaultFont": "Inter-Bold",
+  "overlays": [
+    {
+      "t": 0.2,
+      "until": 4.0,
+      "text": "KINETIC TEXT",
+      "x": "50%",
+      "y": "45%",
+      "from": { "y": "-25%", "opacity": 0 },
+      "ease": "out-back",
+      "animateUntil": 1.0,
+      "size": 160,
+      "color": "#ff6b9d",
+      "stroke": 6,
+      "strokeColor": "#1a0410",
+      "shadow": true
+    },
+    {
+      "t": 0.6,
+      "until": 4.0,
+      "text": "for ffmpeg",
+      "x": "50%",
+      "y": "60%",
+      "from": { "y": "25%", "opacity": 0 },
+      "ease": "out-cubic",
+      "animateUntil": 1.4,
+      "size": 64,
+      "color": "white",
+      "opacity": 0.85
+    }
+  ]
+}

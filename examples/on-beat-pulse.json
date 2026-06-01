@@ -1,0 +1,22 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "defaultFont": "Inter-Bold",
+  "overlays": [
+    {
+      "t": 0.0,
+      "until": 8.0,
+      "text": "DROP",
+      "x": "50%",
+      "y": "50%",
+      "ease": "beat",
+      "beats": [1.0, 1.5, 2.0, 2.5, 3.5, 4.0, 4.5, 5.0],
+      "size": 220,
+      "color": "#ffe066",
+      "stroke": 8,
+      "strokeColor": "#1a0a10",
+      "shadow": true
+    }
+  ]
+}

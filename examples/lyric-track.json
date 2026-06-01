@@ -1,0 +1,36 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "defaultFont": "Inter-Bold",
+  "defaultSize": 96,
+  "defaultColor": "white",
+  "overlays": [
+    {
+      "t": 0.0, "until": 1.4, "text": "I heard",
+      "x": "50%", "y": "50%",
+      "from": { "y": "8%", "opacity": 0 }, "ease": "out-cubic", "animateUntil": 0.25
+    },
+    {
+      "t": 1.4, "until": 2.6, "text": "there was",
+      "x": "50%", "y": "50%",
+      "from": { "y": "8%", "opacity": 0 }, "ease": "out-cubic", "animateUntil": 1.65
+    },
+    {
+      "t": 2.6, "until": 4.0, "text": "a secret chord",
+      "x": "50%", "y": "50%",
+      "from": { "y": "8%", "opacity": 0 }, "ease": "out-back", "animateUntil": 2.95,
+      "size": 120, "color": "#ff6b9d"
+    },
+    {
+      "t": 4.0, "until": 6.2, "text": "that David played",
+      "x": "50%", "y": "50%",
+      "from": { "y": "8%", "opacity": 0 }, "ease": "out-cubic", "animateUntil": 4.3
+    },
+    {
+      "t": 6.2, "until": 8.0, "text": "and it pleased the Lord",
+      "x": "50%", "y": "50%",
+      "from": { "y": "8%", "opacity": 0 }, "ease": "out-cubic", "animateUntil": 6.5
+    }
+  ]
+}
